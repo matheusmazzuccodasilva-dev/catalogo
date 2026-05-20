@@ -1,0 +1,295 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef2f7;
+  color: #172033;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-weight: 700;
+  background: #2563eb;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+input, select {
+  width: 100%;
+  border: 1px solid #d6dbe6;
+  border-radius: 10px;
+  padding: 12px;
+  background: white;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #172033, #2563eb);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  padding: 34px;
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.25);
+}
+
+.login-card h1 {
+  margin: 0 0 10px;
+}
+
+.login-card p {
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.login-card label {
+  display: block;
+  margin: 16px 0 8px;
+  font-weight: 700;
+}
+
+.login-card button {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.error, .toast {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+.sidebar {
+  background: #111827;
+  color: white;
+  padding: 28px;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
+.sidebar h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.sidebar p {
+  color: #cbd5e1;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.sidebar button {
+  width: 100%;
+  margin-bottom: 10px;
+  background: transparent;
+  text-align: left;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.sidebar button.active,
+.sidebar button:hover {
+  background: #2563eb;
+}
+
+.sidebar .logout {
+  background: #dc2626;
+  margin-top: 24px;
+}
+
+.content {
+  padding: 30px;
+}
+
+.header {
+  margin-bottom: 22px;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 34px;
+}
+
+.header p {
+  margin: 8px 0 0;
+  color: #64748b;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.metric, .panel {
+  background: white;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.metric span {
+  display: block;
+  color: #64748b;
+  margin-bottom: 10px;
+}
+
+.metric strong {
+  font-size: 34px;
+}
+
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.list-item, .table-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+
+.list-item span {
+  font-weight: 700;
+}
+
+.table-row p {
+  margin: 5px 0;
+  color: #64748b;
+}
+
+.table-row small {
+  color: #475569;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.actions button {
+  padding: 10px 14px;
+}
+
+button.danger {
+  background: #dc2626;
+}
+
+.form {
+  background: white;
+  padding: 18px;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.product-form {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.movement-form {
+  grid-template-columns: 1.3fr 0.8fr 0.8fr 0.9fr 1.2fr auto;
+}
+
+.low-stock, .danger-bg {
+  background: #fff1f2;
+  border-color: #fecdd3;
+}
+
+.badge {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 4px 8px;
+  background: #dc2626;
+  color: white;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+  background: #172033;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    min-height: auto;
+    position: static;
+  }
+
+  .cards, .grid-two, .form, .product-form, .movement-form {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
+    padding: 18px;
+  }
+
+  .table-row, .list-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
